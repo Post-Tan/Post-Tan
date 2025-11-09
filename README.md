@@ -1,67 +1,68 @@
 # 🌒 POST-Tan
 
-**POST-Tan** 来自 **POST 实验室**，我们专注于 **计算机系统结构 🏛️** 与 **存储系统 🧠**，面向 **大模型推理与训练 🚀**、**CXL 新型内存体系 🔗** 等前沿方向，探索 **AI 系统的下一代形态**。
+**POST-Tan** is a research team from **POST Lab**, focusing on **Computer Architecture 🏛️** and **Memory & Storage Systems 🧠**, especially in the context of **Large-Scale AI Models 🚀** and **CXL-based Disaggregated Memory 🔗**.
 
-我们相信：  
-> **系统与存储，决定智能的上限。**
+We explore how **system architecture**, **memory hierarchy**, and **runtime design** shape the scalability and efficiency of modern AI systems.
+
+> **System and Memory define the upper bound of Intelligence.**
 
 ---
 
-## 🔥 研究方向 Focus
+## 🔥 Research Focus
 
-| 方向 | 关键词 | 我们在做什么 |
+| Area | Keywords | What We Aim For |
 |---|---|---|
-| 🏛️ **系统结构 Architecture** | 流水线 / NUMA / 加速结构 | 从硬件执行路径上优化 AI 运行效率 |
-| 🧠 **内存与存储 Memory & Storage** | CXL / 分级内存 / KV Cache | 打破大模型推理过程中的“内存墙” |
-| 🚀 **大模型推理 Large Model Inference** | vLLM / TensorRT-LLM / SGLang | 优化推理性能、带宽利用和并发效率 |
-| 🔗 **内存解耦 & CXL Ecosystem** | Memory pooling / Fabric / Co-design | 重新组织“算力—存储—网络”关系 |
-| ⚙️ **运行时系统 Runtime Systems** | 调度 / 预取 / 数据流图 | 让大模型“跑得稳、跑得快、跑得省” |
+| 🏛️ **Computer Architecture** | Micro-architecture / Dataflow / Heterogeneous compute | Design systems that efficiently run AI workloads |
+| 🧠 **Memory & Storage Systems** | CXL / Hierarchical Memory / KV Cache | Break the memory bottleneck in large model inference |
+| 🚀 **Large Model Inference Systems** | vLLM / TensorRT-LLM / SGLang | Faster, cheaper, scalable inference runtimes |
+| 🔗 **Disaggregated Memory via CXL** | Memory pooling / Fabric / Co-design | Re-define how compute interacts with memory |
+| ⚙️ **AI Runtime & System Software** | Scheduling / Prefetch / Offloading | Smarter execution pipelines for large AI workloads |
 
 ---
 
-## 🌌 我们正在探索的主题
+## 🌌 Current Topics
 
-- 📦 **KV Cache 分层管理、卸载、预取**
-- 🍥 CXL **异构内存池与一致性模型**
-- 🔄 大模型推理 **多设备/多节点并行**
-- 🎛️ **系统-模型协同** (system–model co-design)
-- 🔍 Trace-driven & workload-aware 性能优化
-
----
-
-## 🎯 我们的使命 Mission
-
-> 让 **AI** 不仅更强，  
-> 还要 **更高效、更可扩展、更优雅地运行。**
-
-我们追求 **从硬件到软件、从体系结构到运行时的端到端共设计**。
+- 📦 Hierarchical **KV Cache** management (eviction, prefetch, swap)
+- 🔄 **Multi-device** and **distributed** inference scheduling
+- 🔗 **CXL-based** memory disaggregation & pooling experiments
+- 🎛️ Runtime and hardware **co-design** for AI workloads
+- 🔍 **Trace-driven** performance analysis and modeling
 
 ---
 
-## 🤝 合作 Collaboration
+## 🎯 Mission
 
-我们欢迎以下方向的合作交流：
+> To enable **efficient and scalable intelligence**  
+> through **memory-centric system architecture** and **AI runtime innovations**.
 
-- 🧑‍🏫 高校/研究机构
-- 🏭 AI & 系统架构公司
-- 🧩 开源框架社区
-- ☁️ 云 & HPC 平台团队
+We pursue **end-to-end system co-design** — from hardware to runtime to real workloads.
 
-欢迎通过 **Issue / Discussion** 联系我们，一起构建 **未来的 AI 系统形态**。
+---
+
+## 🤝 Collaboration
+
+We are open to collaboration with:
+
+- 🧑‍🏫 Academic research groups
+- 🏭 AI accelerator & architecture companies
+- ☁️ Cloud / HPC / inference service providers
+- 🧩 Open-source communities
+
+Feel free to start a **Discussion** or open an **Issue** to get in touch.
 
 ---
 
 ## 🏷️ Philosophy
 
 > **Memory shapes intelligence.**  
-> **系统与存储，决定大模型的上限。**
+> **System design determines scalability.**
 
 ---
 
 ## 📚 License
 
-不同仓库可能使用不同 License，请参考对应项目文件。
+Each repository may use its own license — please refer to the LICENSE file in each project.
 
 ---
 
-✨ **欢迎关注、提出 Issue、一起科研、一起开源。**  
+✨ **Follow, star, contribute, and build the future of AI systems with us.**
